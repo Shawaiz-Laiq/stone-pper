@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="nav-bar">
+        <div class="nav same">
+            <h1>Stone Paper Scissor</h1>
+        </div>
+        <div class="computer same">
+            <h3 >Computer Selected <span id="select"></span></h3>
+        </div>
+        <div class="computer same hidden" id="hidden">
+            <h3 id="winner">.</h3>
+        </div>
+    </header>
+    <main>
+        <div class="main-box">
+            <div class="Stone box" id="stone">Stone</div>
+            <div class="Paper box" id="paper">Paper</div>
+            <div class="Scissor box" id="scissor">Scissor</div>
+        </div>
+    </main>
+    <footer >
+        <div class="same">
+            <center>
+                <div class="user">User
+                    <div id="userpoint">0</div>
+                </div>
+            </center>
+            <center>
+                <div class="user">Computer
+                    <div id="compoint">0</div>
+                </div>
+            </center>
+        </div>  
+    </footer>
+    <script src="pp.js"></script>
+</body>
+</html>
